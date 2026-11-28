@@ -9,9 +9,10 @@ It provides the following two main features.
 You can open a context menu on almost any reference field and quickly assign reference objects from the selection history.<br>
 The context menu includes the following options:
 
+- `Suggestions`: Suggest objects from the selection history whose names resemble the field name
 - `Selection History`: Assign any object from the selection history
 - `Hierarchy Tree`: Assign objects from parent-child relationships
-- `Nearest Sibling`: Assign objects from previous or next siblings at the same hierarchy level
+- `Copy from Sibling` / `Copy to Sibling`: Copy values to or from the sibling above or below that has the same component
 - `Get Component`: Assign references by executing GetComponent-related methods
 - `Recently Selected`: Assign recently selected objects that match the target type
 - `Last Assigned`: Assign the last object set using this asset

@@ -10,9 +10,10 @@
 ほぼ全ての参照フィールド上でコンテキストメニューを開き、選択ヒストリーから素早く参照オブジェクトを設定できます。<br>
 コンテキストメニューの項目は以下の通りです。
 
-- `SelectionHistory`: 選択履歴内から任意のオブジェクトを設定
+- `Suggestions`: 選択履歴の中から、変数名に似た名前のオブジェクトを候補として表示
+- `Selection History`: 選択履歴内から任意のオブジェクトを設定
 - `Hierarchy Tree`: 親子関係のあるオブジェクトから設定
-- `Nearest Sibling`: 同階層の前後のオブジェクトから設定
+- `Copy from Sibling` / `Copy to Sibling`: 同じコンポーネントを持つ、同階層の上下のオブジェクトと値をコピー
 - `Get Component`: GetComponent系のメソッドを実行し設定
 - `Recently Selected`: 対象の型を持つ、最近選択したオブジェクトを設定
 - `Last Assigned`: このアセットにより最後に設定したオブジェクトを設定
